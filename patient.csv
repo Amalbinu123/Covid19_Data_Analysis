@@ -1,0 +1,11 @@
+id,sex,birth_year,country,region,group,infection_reason,infection_order,infected_by,contact_number,confirmed_date,released_date,deceased_date,state
+1,female,1984.0,China,filtered at airport,,visit to Wuhan,1.0,,,2020-01-20,2020-02-05,,released
+2,male,1964.0,Korea,filtered at airport,,visit to Wuhan,1.0,,,2020-01-26,2020-02-12,,released
+3,male,1966.0,Korea,capital area,,visit to Wuhan,1.0,,,2020-01-30,2020-02-18,,isolated
+4,male,1964.0,Korea,capital area,,visit to Wuhan,1.0,,,2020-01-30,2020-02-15,,isolated
+5,male,1987.0,Korea,capital area,,visit to Wuhan,1.0,,,2020-01-31,2020-02-14,,isolated
+6,female,1992.0,Korea,capital area,,contact with patient,2.0,3.0,15.0,2020-02-02,2020-02-18,,released
+7,male,1970.0,Korea,capital area,,contact with patient,2.0,3.0,8.0,2020-02-05,2020-02-22,,released
+8,female,1980.0,Korea,capital area,,visit to Wuhan,1.0,,,2020-02-10,2020-02-25,,isolated
+9,male,1995.0,Korea,capital area,,contact with patient,2.0,6.0,45.0,2020-02-12,,,isolated
+10,female,1975.0,Korea,capital area,,contact with patient,2.0,6.0,12.0,2020-02-15,,,isolated
